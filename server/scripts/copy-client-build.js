@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // client dist path
-const clientDist = path.join(__dirname, "..", "..", "..", "client", "dist");
+const clientDist = path.join(__dirname, "..", "..", "client", "dist");
 // server public path
 const publicDir = path.join(__dirname, "..", "public");
 
